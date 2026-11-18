@@ -400,6 +400,7 @@ cat(r"--(
 <div class="toolkit-box">
 <h3>WATCH FILMS/SERIES</h3>
 <ul>
+  <li><a href="https://cinejoy.pk/" target="_blank" rel="noopener noreferrer">Cine joy</a></li>
   <li><a href="https://mubi.com/" target="_blank" rel="noopener noreferrer">MUBI</a></li>
   <li><a href="https://deepwebnest.com/" target="_blank" rel="noopener noreferrer">Deep Web Nest</a></li>
   <li><a href="https://flixer.cx/" target="_blank" rel="noopener noreferrer">FLIXER</a></li>
@@ -755,9 +756,11 @@ cat(r"--(
 ```{r pdf-tools, echo=FALSE, results='asis'}
 cat(r"--(
 <div class="toolkit-box">
-<h3>PDF TOOLS</h3>
+<h3>TOOLS</h3>
 <ul>
-  <li><a href="https://www.ilovepdf.com/" target="_blank" rel="noopener noreferrer">Online PDF tools</a></li>
+  <li><a href="https://turboscribe.ai/" target="_blank" rel="noopener noreferrer">Video to text (1)</a></li>
+  <li><a href="https://audiototext.com/" target="_blank" rel="noopener noreferrer">Video to text (2)</a></li>
+  <li><a href="https://www.ilovepdf.com/" target="_blank" rel="noopener noreferrer">I love PDF</a></li>
   <li><a href="https://smallpdf.com/" target="_blank" rel="noopener noreferrer">Smallpdf</a></li>
   <li><a href="https://draftable.com/compare" target="_blank" rel="noopener noreferrer">Compare pdfs</a></li>
   <li><a href="https://simplypdf.com/" target="_blank" rel="noopener noreferrer">Convert PDF to Word - SimplyPDF</a></li>
