@@ -201,6 +201,7 @@ cat(r"--(
 <div class="toolkit-box">
 <h3>SONGS</h3>
 <ul>
+  <li><a href="https://www.youtube.com/watch?v=NmS3m0OG-Ug" target="_blank" rel="noopener noreferrer">Severance</a></li>
   <li><a href="https://www.youtube.com/watch?v=-OkgIYsILQM" target="_blank" rel="noopener noreferrer">Gabriel (Protomensch)</a></li>
   <li><a href="https://www.youtube.com/watch?v=1oZAhYyTTKE" target="_blank" rel="noopener noreferrer">Gabriel (Can You See Everything?)</a></li>
   <li><a href="https://www.youtube.com/watch?v=TLLIGimgXSY" target="_blank" rel="noopener noreferrer">Don't Dream It's Over</a></li>
