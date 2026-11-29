@@ -92,6 +92,7 @@ cat(r"--(
 <div class="toolkit-box">
 <h3>BACKGROUND SOUNDS</h3>
 <ul>
+  <li><a href="https://www.youtube.com/watch?v=PyWQxG6rpNo&t=0" target="_blank" rel="noopener noreferrer">Psychedelic Desert Rock Vibes</a></li>
   <li><a href="https://www.youtube.com/watch?v=cmCQNUOIl5g" target="_blank" rel="noopener noreferrer">lowkey ambient</a></li>
 
   <li><a href="https://www.youtube.com/watch?v=7qJFyxZkTuU" target="_blank" rel="noopener noreferrer">Heavy rain</a></li>
