@@ -176,6 +176,7 @@ cat(r"--(
 <div class="toolkit-box">
 <h3>COLLABS 2</h3>
 <ul>
+  <li><a href="https://app.vincula.cl" target="_blank" rel="noopener noreferrer">Vincula</a></li>
   <li><a href="https://drive.google.com/drive/folders/1ihGU5TmsY86uk-R-VvNtVmjF1zIzbptW" target="_blank" rel="noopener noreferrer">emBODY BodilyAnger</a></li>
   <li><a href="https://drive.google.com/drive/folders/1t01BjxFwpzW_Th5cb0iHEIU_ne_myiNK" target="_blank" rel="noopener noreferrer">emBODY Alejandra</a></li>
 
